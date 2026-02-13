@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Will You Be My Valentine 💘</title>
+
+    <style>
+        body {
+            text-align: center;
+            background: pink;
+            font-family: 'Comic Sans MS';
+        }
+
+        button {
+            padding: 15px 30px;
+            font-size: 20px;
+            border-radius: 15px;
+            border: none;
+            cursor: pointer;
+        }
+
+	h1 {
+            margin-top: 50px;
+            color: #d1006c;
+        }
+
+        #yes {
+            background: #ff4d88;
+            color: white;
+        }
+
+        #no {
+            background: #444;
+            color: white;
+            position: absolute;
+        }
+
+    </style>
+</head>
+
+<body>
+
+<!-- 🔒 CONTENT HIDDEN BY DEFAULT -->
+<div id="content" style="display:none;">
+    <h1>Pavan, Will you be my Valentine? 💖</h1>
+    <img src="https://media.tenor.com/anEwctmBYZAAAAAC/cute-love.gif">
+    <br><br>
+    <button id="yes" onclick="yesClicked()">YES</button>
+    <button id="no" onmouseover="moveNo()">NO</button>
+</div>
+
+<!-- 🔐 PASSWORD SCRIPT -->
+<script>
+    var pass = prompt("Enter secret password 💖");
+    if (pass === "panduuuuuu1323") {
+        document.getElementById("content").style.display = "block";
+    } else {
+        document.body.innerHTML =
+            "<h2 style='margin-top:100px'>Access denied 😌</h2>";
+    }
+</script>
+
+
+<script>
+    function moveNo() {
+        const x = Math.random() * (window.innerWidth - 100);
+        const y = Math.random() * (window.innerHeight - 50);
+        document.getElementById("no").style.left = x + "px";
+        document.getElementById("no").style.top = y + "px";
+    }
+
+    function yesClicked() {
+        document.body.innerHTML = `
+ <h1>yeyyeye, I knew it.😉</h1>
+		<h2> Happy Valentine’s Day Panduuu💕</h2>
+
+
+            
+
+<video width="320" autoplay loop playsinline controls>
+
+    <source src="https://res.cloudinary.com/dd0iuu54n/video/upload/v1770988312/us_ic3vuk.mp4" type="video/mp4">
+</video>
+
+
+            <h2>I Loveeee ♡ You ❤️</h2>
+        `;
+    }
+</script>
+
+</body>
+</html>
